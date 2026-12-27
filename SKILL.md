@@ -45,3 +45,10 @@ After implementation, inspect the result at wide and narrow sizes. If a browser 
 Critique the page against the original brief: Is the purpose obvious? Does one clear idea make it memorable? Does every visual element help communicate or operate the interface? Are the words credible and easy to scan? Does the design still work on mobile and with accessibility needs? Fix the most consequential mismatch first, then remove any flourish that does not earn its place.
 
 Finish by reporting what changed and any important checks or limitations. Never claim a visual or functional check passed unless it was actually performed.
+
+## Keep the work intentional and in scope
+
+- A distinctive design comes from the product's real audience, purpose, and content. Choose one memorable visual idea and support it with clear hierarchy; do not rely on a fashionable palette or a repeated card-and-gradient template.
+- Preserve the existing product identity, working behavior, and factual copy unless the user explicitly requests a redesign or content change. Never invent proof, metrics, features, or endorsements.
+- Match the action requested: discussion and critique produce recommendations, not file edits. For implementation, work only on the named surface and directly necessary files; leave other pages and projects untouched.
+- Prefer a small number of deliberate, accessible choices over extra decoration. The primary task must remain obvious at desktop and mobile sizes.
