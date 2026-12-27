@@ -46,9 +46,11 @@ Critique the page against the original brief: Is the purpose obvious? Does one c
 
 Finish by reporting what changed and any important checks or limitations. Never claim a visual or functional check passed unless it was actually performed.
 
-## Keep the work intentional and in scope
+## Honor the brief and finish the experience
 
-- A distinctive design comes from the product's real audience, purpose, and content. Choose one memorable visual idea and support it with clear hierarchy; do not rely on a fashionable palette or a repeated card-and-gradient template.
-- Preserve the existing product identity, working behavior, and factual copy unless the user explicitly requests a redesign or content change. Never invent proof, metrics, features, or endorsements.
-- Match the action requested: discussion and critique produce recommendations, not file edits. For implementation, work only on the named surface and directly necessary files; leave other pages and projects untouched.
-- Prefer a small number of deliberate, accessible choices over extra decoration. The primary task must remain obvious at desktop and mobile sizes.
+- Let the user's stated direction and the product's existing visual identity guide the work. Choose a distinctive treatment for a reason rooted in the audience and task, not by default.
+- In a refinement, preserve the incumbent behavior, copy, identity, and out-of-scope areas. In a redesign, preserve product facts and function while deliberately replacing the old visual direction; ask before changing factual copy or adding claims.
+- Make the opening view explain the product's purpose and useful next action. Give polish to the whole experience, including responsive layouts, readable type, contrast, spacing, focus, and important interface states.
+- Inspect the result at intended screen sizes and fix the most consequential mismatch with the brief before finishing.
+
+Source basis: summarized and adapted from [Impeccable's core principles](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/SKILL.md), [craft floor](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/reference/craft-floor.md), and [new-work guidance](https://github.com/pbakaus/impeccable/blob/main/.claude/skills/impeccable/reference/new-work.md).
